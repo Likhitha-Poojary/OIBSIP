@@ -151,7 +151,6 @@ DataAnalytics-L1-EDARetailSales/
 ├── retail_sales_dataset.csv
 ├── README.md
 ├── output/
-└── screenshots/
 ```
 
 ---
